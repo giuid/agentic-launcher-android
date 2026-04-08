@@ -1,0 +1,19 @@
+# ─── Dipendenze Desktop (sviluppo/test su Mac/Linux) ───────────────────────
+# Per l'app in esecuzione su Android le dipendenze sono in buildozer.spec
+
+kivy==2.3.0
+kivymd==1.2.0
+
+# llama-cpp-python: installazione base (CPU only)
+# Per Vulkan GPU (Linux con driver Vulkan installati):
+#   CMAKE_ARGS="-DLLAMA_VULKAN=on" pip install llama-cpp-python
+# Per Metal GPU (macOS Apple Silicon):
+#   CMAKE_ARGS="-DLLAMA_METAL=on" pip install llama-cpp-python
+llama-cpp-python==0.2.90
+
+# pyjnius: su desktop installato ma le chiamate Android sono simulate
+pyjnius==1.6.1
+
+# Utility
+requests==2.31.0
+pillow==10.3.0

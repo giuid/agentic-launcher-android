@@ -1,0 +1,32 @@
+# Agentic Launcher — .gitignore
+
+# Modello GGUF (file grandi, non committare su git)
+assets/*.gguf
+assets/*.task
+assets/*.bin
+
+# Librerie native compilate
+assets/*.so
+*.so
+
+# Build artifacts Buildozer
+.buildozer/
+bin/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
